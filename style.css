@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  
+  background-color: #f7f7f7;
+  color: #111;
+  text-align: center;
+  overflow-x: hidden;
+  position: relative;
+  min-height: 100vh;
+  font-size: 18px;
+}
+
+
+.navbar {
+  width: 90%;
+  height: 65px;
+  background: rgba(255,255,255,0.95);
+  border-radius: 16px;
+  margin: 24px auto 0 auto;
+  max-width: 98vw;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 32px;
+  box-shadow: 0 4px 24px rgba(60, 60, 120, 0.08);
+  z-index: 10;
+  position: relative;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: bold;
+  font-size: 18px;
+  color: #2c2c54;
+}
+
+.logo img {
+  height: 45px;
+  width: 170px;
+}
+
+.initiative {
+  font-size: 0.95rem;
+  color: #4e5d6c;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.initiative img {
+  height: 68px;
+  width: 173px;
+  margin-right: -34px;
+}
+
+
+.main-container {
+  min-height: calc(100vh - 113px);
+  
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  position: relative;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  margin-top: 32px;
+}
+
+.main-logo {
+  width: px; 
+  max-width: 90vw;
+  margin-bottom: 25px;
+}
+
+.content .description {
+  max-width: 564px;
+  margin-bottom: 20px;
+  font-size: 18px;
+}
+
+.launching {
+  font-size: 44px;
+}
+
